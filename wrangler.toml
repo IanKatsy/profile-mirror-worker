@@ -1,0 +1,24 @@
+
+# 11-12-2025 (dd-mm-yyyy), IanKatsy
+# Worker used to get static urls for my discord acount pfp/decoration
+
+name = "discord-profile-mirror"
+main = "src/index.js"
+compatibility_date = "2024-01-01"
+
+workers_dev = false
+
+[[r2_buckets]]
+binding = "R2_CACHE_dc0"
+bucket_name = "data-cache-0"
+
+[[kv_namespaces]]
+binding = "KV"
+id = "6a0d86f58f8f42718b2d4c4a2d7fb23e"
+
+[triggers]
+crons = ["0 0 * * *"]
+
+[vars]
+PROJECT_IDENTIFIER = "profile"
+DISCORD_USER_ID = "301016841952952321"
